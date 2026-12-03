@@ -150,19 +150,6 @@ I enjoy learning through practical challenges, exploring new technologies, and u
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&title_color=ba83a4&icon_color=d69bb9&text_color=8b8290&bg_color=fff9fc" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&title_color=ba83a4&text_color=8b8290&bg_color=fff9fc" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFF9FC&ring=D69BB9&fire=E6A7C3&currStreakLabel=BA83A4&sideLabels=8B8290&dates=8B8290" width="70%" />
-</p>
-
----
-
 ## 💌 Let's Connect!
 
 I'm always happy to connect with fellow developers, engineers, and technology enthusiasts.
